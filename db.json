@@ -1,0 +1,6 @@
+{
+  "produtos": [
+    { "id": "1", "nome": "Teclado Mecânico", "descricao": "Teclado USB com iluminação e switches mecânicos.", "categoria": "Periféricos", "preco": 189.9, "quantidade": 12, "sku": "TEC-001", "dataCadastro": "2026-12-01" },
+    { "id": "2", "nome": "Mouse Sem Fio", "descricao": "Mouse óptico sem fio com conexão USB.", "categoria": "Periféricos", "preco": 79.9, "quantidade": 3, "sku": "MOU-002", "dataCadastro": "2026-12-01" }
+  ]
+}
